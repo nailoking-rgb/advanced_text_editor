@@ -95,6 +95,9 @@ class SymSpellAdapter(QObject):
         if not self.enabled or not self.sym_spell:
             return True
         
+        # ПРИВЕДЕНИЕ К НИЖНЕМУ РЕГИСТРУ
+        word = word.lower()
+        
         # Убираем пунктуацию, но длину НЕ проверяем
         word = word.strip('.,!?;:""\'()[]{}<>-—')
         if not word or word.isdigit():

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+
+# Виртуальное окружение
+venv/
+env/
+.env
+.venv/
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи и временные файлы
+*.log
+*.bak
+*.tmp
+
+# Файлы проектов
+*.whl
+*.egg-info/
+build/
+dist/
+
+# Системные файлы
+Thumbs.db
+.DS_Store
